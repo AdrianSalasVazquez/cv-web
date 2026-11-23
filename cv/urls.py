@@ -2,5 +2,5 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path('', views.index_cv, name='index_cv'),
+    path('', views.CVView.as_view(), name='index_cv'),
 ]

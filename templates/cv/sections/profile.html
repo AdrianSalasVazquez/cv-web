@@ -11,18 +11,18 @@
       {% endif %}
 
       <div class="col">
-        <h1 class="display-5 fw-bold">{{ profile.name }}</h1>
+        <h1 class="display-5 fw-bold mb-0">{{ profile.name }}</h1>
         <p class="lead text-primary">{{ profile.job_title }}</p>
 
-        <ul class="list-inline mb-0">
-          <li class="list-inline-item">
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">
             <a class="icon-link" href="mailto:{{ profile.email }}">
               <i class="bi bi-envelope-at-fill"></i>
               {{ profile.email }}
             </a>
           </li>
           {% if profile.phone %}
-            <li class="list-inline-item">
+            <li class="list-group-item">
               <a class="icon-link" href="tel:{{ profile.phone.as_e164 }}">
                 <i class="bi bi-telephone-fill"></i>
                 {{ profile.phone.as_international }}
@@ -30,26 +30,30 @@
             </li>
           {% endif %}
           {% if profile.location %}
-            <li class="list-inline-item">
+            <li class="list-group-item">
               <i class="bi bi-geo-alt-fill"></i>
               {{ profile.location }}
             </li>
           {% endif %}
-          {% if profile.github_url %}
-            <li class="list-inline-item">
-              <a class="icon-link" href="{{ profile.github_url }}">
-                <i class="bi bi-github"></i>
-                GitHub
-              </a>
-            </li>
-          {% endif %}
-          {% if profile.linkedin_url %}
-            <li class="list-inline-item">
-              <a class="icon-link" href="{{ profile.linkedin_url }}">
-                <i class="bi bi-linkedin"></i>
-                LinkedIn
-              </a>
-            </li>
+          {% if profile.linkedin_url or profile.github_url %}
+          <ul class="list-group list-group-inline list-group-item">
+            {% if profile.linkedin_url %}
+              <li class="list-inline-item">
+                <a class="icon-link" href="{{ profile.linkedin_url }}">
+                  <i class="bi bi-linkedin"></i>
+                  LinkedIn
+                </a>
+              </li>
+            {% endif %}
+            {% if profile.github_url %}
+              <li class="list-inline-item">
+                <a class="icon-link" href="{{ profile.github_url }}">
+                  <i class="bi bi-github"></i>
+                  GitHub
+                </a>
+              </li>
+            {% endif %}
+          </ul>
           {% endif %}
         </ul>
 

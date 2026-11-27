@@ -1,3 +1,4 @@
-$primary: #00666b;
-$font-family-sans-serif: "Inter", system-ui, sans-serif;
-$border-radius: 0.75rem;
+$primary: #113849;
+$body-bg: tint-color($primary, 94%);
+$body-color: shade-color($primary, 75%);
+$card-bg: #fff;

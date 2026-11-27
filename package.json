@@ -9,8 +9,8 @@
     "sass": "^1.108.2"
   },
   "scripts": {
-    "css:build": "sass --load-path=node_modules --quiet-deps --style=compressed scss/main.scss static/css/main.css",
-    "css:watch": "sass --load-path=node_modules --quiet-deps --watch scss/main.scss static/css/main.css",
+    "css:build": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import --style=compressed scss/main.scss static/css/main.css",
+    "css:watch": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import --watch scss/main.scss static/css/main.css",
     "js:copy": "mkdir -p static/js && cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js static/js/"
   }
 }

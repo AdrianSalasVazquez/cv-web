@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 11:50+0100\n"
+"POT-Creation-Date: 2026-11-26 17:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -71,6 +71,18 @@ msgstr "habilidad"
 msgid "skills"
 msgstr "habilidades"
 
-#: templates/cv/sections/experience.html:5
+#: templates/base.html:34 templates/cv/sections/experience.html:4
 msgid "Experience"
 msgstr "Experiencia"
+
+#: templates/base.html:35
+msgid "Education"
+msgstr "Educación"
+
+#: templates/base.html:36
+msgid "Skills"
+msgstr "Habilidades"
+
+#: templates/base.html:37
+msgid "Projects"
+msgstr "Proyectos"

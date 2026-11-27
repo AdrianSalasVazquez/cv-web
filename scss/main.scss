@@ -1,5 +1,5 @@
+@import "bootstrap/scss/functions"; 
 // Variables personalizadas (ANTES de importar Bootstrap, para que las sobrescriban)
 @import "variables";
-
 // Bootstrap completo
 @import "bootstrap/scss/bootstrap";

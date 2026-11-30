@@ -1,6 +1,69 @@
 {% load i18n %}
 <section id="experience" class="py-5">
     <div class="container">
-        <h2>{% trans "Experience" %}</h2>
+        <div class="rounded-4 overflow-hidden shadow-sm bg-white">
+            <header class="bg-primary text-white text-center p-3">
+
+                <h2 class="display-8 fw-bold">{% trans "Experience" %}</h2>
+                
+            </header>
+
+            <div class="accordion accordion-flush" id="accordionExperience">
+                {% for experience in experiences %}
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button
+                                class="accordion-button {% if not forloop.first %} collapsed {% endif %}"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#experience-{{ experience.pk }}"
+                                aria-expanded="{% if forloop.first %} true {% else %} false {% endif %}"
+                                aria-controls="exp-{{ experience.pk }}">
+
+                                {% if experience.logo %}
+                                    <img src="{{ experience.logo.url }}" alt="{{ experience.organization }}" height="40" class="rounded me-3">
+                                {% endif %}
+
+                                <span class="flex-grow-1">
+                                    <span class="d-block fw-semibold">{{ experience.position }}</span>
+                                    <span class="d-block small text-body-secondary">{{ experience.organization }}</span>
+                                </span>
+
+                                <span class="small text-body-secondary d-none d-md-block me-3">
+                                    {{ experience.period }}
+                                </span>
+
+                            </button>
+                        </h3>
+
+                        <div
+                            id="experience-{{ experience.pk }}"
+                            class="accordion-collapse collapse {% if forloop.first %} show {% endif %}"
+                            data-bs-parent="#accordionExperience">
+
+                            <div class="accordion-body">
+
+                                <p class="small text-body-secondary d-md-none">{{ experience.period }}</p>
+
+                                {% if experience.organization_url %}
+                                    <a class="icon-link mb-3" href="{{ experience.organization_url }}" target="_blank" rel="noopener">
+                                        <i class="bi bi-box-arrow-up-right"></i>{% trans "Company website" %}
+                                    </a>
+                                {% endif %}
+
+                                <ul class="mb-0">
+                                    {% for point in experience.points.all %}
+                                    <li>{{ point.text }}</li>
+                                    {% endfor %}
+                                </ul>
+
+                            </div>
+                        </div>
+
+                    </div>
+                {% endfor %}
+            </div>
+            
+        </div>
     </div>
 </section>

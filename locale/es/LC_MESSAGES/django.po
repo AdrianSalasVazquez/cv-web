@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 16:21+0100\n"
+"POT-Creation-Date: 2026-11-30 16:02+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,6 +18,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
 "1 : 2;\n"
+
+#: cv/models/base.py:24
+msgid "Present"
+msgstr "Actualidad"
 
 #: cv/models/education.py:10 cv/models/education.py:11
 msgid "education"
@@ -71,7 +75,7 @@ msgstr "habilidad"
 msgid "skills"
 msgstr "habilidades"
 
-#: templates/base.html:35 templates/cv/sections/experience.html:4
+#: templates/base.html:35 templates/cv/sections/experience.html:7
 msgid "Experience"
 msgstr "Experiencia"
 
@@ -87,6 +91,10 @@ msgstr "Habilidades"
 msgid "Projects"
 msgstr "Proyectos"
 
-#: templates/cv/sections/profile.html:59
+#: templates/cv/sections/experience.html:51
+msgid "Company website"
+msgstr "Página web corporativa"
+
+#: templates/cv/sections/profile.html:60
 msgid "About me"
 msgstr "Sobre mí"

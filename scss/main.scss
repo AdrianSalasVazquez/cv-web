@@ -3,3 +3,7 @@
 @import "variables";
 // Bootstrap completo
 @import "bootstrap/scss/bootstrap";
+
+html {
+  scroll-padding-top: $nav-offset;
+}

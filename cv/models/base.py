@@ -19,7 +19,11 @@ class TimelineEntry(models.Model):
 
     @property
     def period(self):
-        format = "Y" if self.year_only else "M Y"
-        start = date_format(self.start_date, format)
-        end = date_format(self.end_date, format) if self.end_date else _("Present")
-        return f"{start} - {end}"
+        fmt = "Y" if self.year_only else "M Y"
+        start = date_format(self.start_date, fmt)
+
+        if self.end_date is None:
+            return f"{start} - {_('Present')}"
+
+        end = date_format(self.end_date, fmt)
+        return start if start == end else f"{start} - {end}"

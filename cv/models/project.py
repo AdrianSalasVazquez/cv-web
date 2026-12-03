@@ -16,3 +16,6 @@ class Project(models.Model):
         ordering = ["order"]
         verbose_name = _("project")
         verbose_name_plural = _("projects")
+
+    def __str__(self):
+        return self.title

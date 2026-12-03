@@ -9,6 +9,9 @@ class Experience(TimelineEntry):
         verbose_name = _("experience")
         verbose_name_plural = _("experience")
 
+    def __str__(self):
+            return f"{self.position} | {super().__str__()}"
+
 
 class ExperiencePoint(models.Model):
     experience = models.ForeignKey(

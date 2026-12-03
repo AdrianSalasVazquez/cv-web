@@ -1,9 +1,13 @@
-@import "bootstrap/scss/functions"; 
+// Funciones SCSS de bootstrap
+@import "bootstrap/scss/functions";
+
 // Variables personalizadas (ANTES de importar Bootstrap, para que las sobrescriban)
 @import "variables";
-// Bootstrap completo
+
+// Bootstrap completo (Luego importar solo los componentes necesarios no todo)
 @import "bootstrap/scss/bootstrap";
 
+// Necesario para ajustar la scrollbar a la navbar
 html {
   scroll-padding-top: $nav-offset;
 }

@@ -1,8 +1,15 @@
+// Variables de color básicas
 $primary: #113849;
 $body-bg: tint-color($primary, 94%);
 $body-color: shade-color($primary, 75%);
+
+// Colores de fondo de componentes principales
 $card-bg: #fff;
 $list-group-bg: #fff;
 $accordion-bg: #fff;
+
+// Color de fondo de la progressbar
+$progress-bg: tint-color($primary, 80%);
+
+// Variable para que el scroll se ajuste bien al tamaño de la navbar
 $nav-offset: 6.1rem;
-$accordion-padding-x: 1.5rem;

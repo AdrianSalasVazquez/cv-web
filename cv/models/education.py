@@ -9,3 +9,6 @@ class Education(TimelineEntry):
     class Meta(TimelineEntry.Meta):
         verbose_name = _("education")
         verbose_name_plural = _("education")
+
+    def __str__(self):
+        return f"{self.title} | {super().__str__()}"

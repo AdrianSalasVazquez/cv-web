@@ -11,6 +11,9 @@ class SkillCategory(models.Model):
         verbose_name = _("skill category")
         verbose_name_plural = _("skill categories")
 
+    def __str__(self):
+            return self.name
+
 
 class Skill(models.Model):
     category = models.ForeignKey(
@@ -26,3 +29,6 @@ class Skill(models.Model):
         ordering = ["category__order", "order"]
         verbose_name = _("skill")
         verbose_name_plural = _("skills")
+
+    def __str__(self):
+        return self.name

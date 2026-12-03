@@ -3,11 +3,12 @@
     <div class="container">
         <div class="rounded-4 overflow-hidden shadow-sm bg-white">
 
-            <header class="bg-primary text-white text-center p-3">
+            <header class="text-bg-primary text-center p-3">
                 <h2 class="h3 fw-bold mb-0">{% trans "Experience" %}</h2>
             </header>
 
             <div class="accordion accordion-flush" id="accordionExperience">
+
                 {% for experience in experiences %}
                     <div class="accordion-item">
                         <h3 class="accordion-header">

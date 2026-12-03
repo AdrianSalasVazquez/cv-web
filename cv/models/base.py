@@ -27,3 +27,7 @@ class TimelineEntry(models.Model):
 
         end = date_format(self.end_date, fmt)
         return start if start == end else f"{start} - {end}"
+
+    def __str__(self):
+        return f"{self.organization} | {self.period}"
+    

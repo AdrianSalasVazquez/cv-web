@@ -19,3 +19,7 @@ class Language(models.Model):
         ordering = ["order"]
         verbose_name = _("language")
         verbose_name_plural = _("languages")
+
+    def __str__(self):
+        return f"{self.name} - {self.level}"
+    

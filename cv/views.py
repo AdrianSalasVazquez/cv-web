@@ -15,7 +15,7 @@ class CVView(TemplateView):
             profile=Profile.objects.first(),
             experiences=Experience.objects.filter(is_visible=True).prefetch_related("points"),
             education=Education.objects.filter(is_visible=True),
-            skill_categories=SkillCategory.objects.prefetch_related("skills"),
+            skill_categories=SkillCategory.objects.prefetch_related("skills").filter(skills__isnull=False).distinct(),
             languages=Language.objects.all(),
             projects=Project.objects.filter(is_visible=True).prefetch_related("technologies"),
         )

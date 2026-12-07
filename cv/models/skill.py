@@ -1,6 +1,6 @@
 from django.db import models
 from django.utils.translation import gettext_lazy as _
-from django.core.validators import MaxValueValidator
+from django.core.validators import MaxValueValidator, FileExtensionValidator
 
 class SkillCategory(models.Model):
     name = models.CharField(max_length=80)
@@ -22,6 +22,10 @@ class Skill(models.Model):
     name = models.CharField(max_length=80)
     level = models.PositiveSmallIntegerField(
         default=50, validators=[MaxValueValidator(100)]
+    )
+    icon = models.FileField(
+        upload_to="skills/", blank=True,
+        validators=[FileExtensionValidator(["svg"])],
     )
     order = models.PositiveIntegerField(default=0)
 

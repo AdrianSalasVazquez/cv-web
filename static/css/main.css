@@ -4872,7 +4872,7 @@ textarea.form-control-lg {
 }
 .progress,
 .progress-stacked {
-  --bs-progress-height: 1rem;
+  --bs-progress-height: 0.5rem;
   --bs-progress-font-size: 0.75rem;
   --bs-progress-bg: rgb(81.3333333333%, 84.3921568627%, 85.7254901961%);
   --bs-progress-border-radius: var(--bs-border-radius);
@@ -11878,6 +11878,16 @@ textarea.form-control-lg {
 }
 html {
   scroll-padding-top: 6.1rem;
+}
+
+.skill-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  background-color: var(--bs-primary);
+  -webkit-mask: var(--icon) center/contain no-repeat;
+  mask: var(--icon) center/contain no-repeat;
 }
 
 /*# sourceMappingURL=main.css.map */

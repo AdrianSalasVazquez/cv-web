@@ -12,12 +12,12 @@ html {
   scroll-padding-top: $nav-offset;
 }
 
-.skill-icon {
+.svg-icon {
   display: inline-block;
   flex-shrink: 0;
-  width: 1.25rem;
-  height: 1.25rem;
-  background-color: var(--bs-primary);
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
   -webkit-mask: var(--icon) center / contain no-repeat;
   mask: var(--icon) center / contain no-repeat;
 }

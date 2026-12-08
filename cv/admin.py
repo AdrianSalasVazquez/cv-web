@@ -1,6 +1,6 @@
 from django.contrib import admin
 from modeltranslation.admin import TabbedTranslationAdmin, TranslationStackedInline
-from .models import Education, Experience, ExperiencePoint, Language, Profile, Project, SkillCategory, Skill
+from .models import Education, Experience, ExperiencePoint, Language, Profile, SocialLink, Project, SkillCategory, Skill
 
 # Register your models here.
 @admin.register(Education)
@@ -20,9 +20,14 @@ class ExperienceAdmin(TabbedTranslationAdmin):
 class LanguageAdmin(TabbedTranslationAdmin):
     list_display = ("name", "level")
 
+class SocialLinkInline(admin.TabularInline):
+    model = SocialLink
+    extra = 1
+
 @admin.register(Profile)
 class ProfileAdmin(TabbedTranslationAdmin):
     list_display = ("name", "job_title", "email")
+    inlines = [SocialLinkInline]
 
 @admin.register(Project)
 class ProjectAdmin(TabbedTranslationAdmin):

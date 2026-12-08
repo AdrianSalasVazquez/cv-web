@@ -15,25 +15,24 @@
 
         <div class="col">
 
-          {# Cabecera: nombre, cargo e iconos #}
+          {# Cabecera: nombre, cargo y redes sociales #}
           <header class="text-bg-primary text-center p-4">
+
             <h1 class="display-5 fw-bold mb-1">{{ profile.name }}</h1>
             <p class="lead mb-3">{{ profile.job_title }}</p>
 
-            <div class="d-flex justify-content-center gap-3 fs-4">
-              {% if profile.linkedin_url %}
-                <a href="{{ profile.linkedin_url }}" aria-label="LinkedIn"
-                   class="link-light link-opacity-75-hover">
-                  <i class="bi bi-linkedin"></i>
-                </a>
-              {% endif %}
-              {% if profile.github_url %}
-                <a href="{{ profile.github_url }}" aria-label="GitHub"
-                   class="link-light link-opacity-75-hover">
-                  <i class="bi bi-github"></i>
-                </a>
-              {% endif %}
-            </div>
+            {% if profile.social_links.all %}
+              <ul class="list-unstyled d-flex justify-content-center gap-3 fs-4 mb-0">
+                {% for social in profile.social_links.all %}
+                  <li>
+                    <a href="{{ social.url }}" target="_blank" rel="noopener" aria-label="{{ social.name }}" title="{{ social.name }}" class="link-light link-opacity-75-hover">
+                      <span class="svg-icon" style="--icon: url('{{ social.icon.url }}')" aria-hidden="true"></span>
+                    </a>
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+
           </header>
 
           {# Cuerpo: contacto en línea y resumen #}

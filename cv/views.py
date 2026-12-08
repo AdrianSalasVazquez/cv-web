@@ -12,7 +12,7 @@ class CVView(TemplateView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context.update(
-            profile=Profile.objects.first(),
+            profile=Profile.objects.prefetch_related("social_links").first(),
             experiences=Experience.objects.filter(is_visible=True).prefetch_related("points"),
             education=Education.objects.filter(is_visible=True),
             skill_categories=SkillCategory.objects.prefetch_related("skills").filter(skills__isnull=False).distinct(),

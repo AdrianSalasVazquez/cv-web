@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 15:34+0100\n"
+"POT-Creation-Date: 2026-12-10 18:09+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -71,7 +71,7 @@ msgstr "Imagen"
 msgid "Video"
 msgstr "Vídeo"
 
-#: cv/models/project.py:38 templates/cv/sections/projects.html:75
+#: cv/models/project.py:38 templates/cv/sections/projects.html:78
 msgid "Document"
 msgstr "Documento"
 
@@ -103,27 +103,31 @@ msgstr "habilidad"
 msgid "skills"
 msgstr "habilidades"
 
-#: templates/base.html:35 templates/cv/sections/experience.html:7
+#: templates/base.html:37 templates/cv/sections/experience.html:8
 msgid "Experience"
 msgstr "Experiencia"
 
-#: templates/base.html:36 templates/cv/sections/education.html:7
+#: templates/base.html:38 templates/cv/sections/education.html:8
 msgid "Education"
 msgstr "Educación"
 
-#: templates/base.html:37 templates/cv/sections/skills.html:7
+#: templates/base.html:39 templates/cv/sections/skills.html:8
 msgid "Skills"
 msgstr "Habilidades"
 
-#: templates/base.html:38 templates/cv/sections/projects.html:7
+#: templates/base.html:40 templates/cv/sections/projects.html:7
 msgid "Projects"
 msgstr "Proyectos"
 
-#: templates/cv/sections/education.html:30
+#: templates/base.html:58
+msgid "CV template made by Adrián Salas Vázquez"
+msgstr "Plantilla de CV creada por Adrián Salas Vázquez"
+
+#: templates/cv/sections/education.html:36
 msgid "Institution website"
 msgstr "Web de la institución"
 
-#: templates/cv/sections/experience.html:50
+#: templates/cv/sections/experience.html:54
 msgid "Company website"
 msgstr "Web de la empresa"
 
@@ -131,26 +135,26 @@ msgstr "Web de la empresa"
 msgid "About me"
 msgstr "Sobre mí"
 
-#: templates/cv/sections/projects.html:33
+#: templates/cv/sections/projects.html:35
 msgid "Previous"
 msgstr "Anterior"
 
-#: templates/cv/sections/projects.html:43
+#: templates/cv/sections/projects.html:45
 msgid "Slide"
 msgstr "Desliza"
 
-#: templates/cv/sections/projects.html:49
+#: templates/cv/sections/projects.html:51
 msgid "Next"
 msgstr "Siguiente"
 
-#: templates/cv/sections/projects.html:95
+#: templates/cv/sections/projects.html:99
 msgid "View project"
 msgstr "Ver proyecto"
 
-#: templates/cv/sections/projects.html:101
+#: templates/cv/sections/projects.html:105
 msgid "Source code"
 msgstr "Código fuente"
 
-#: templates/cv/sections/skills.html:20
+#: templates/cv/sections/skills.html:24
 msgid "Languages"
 msgstr "Idiomas"

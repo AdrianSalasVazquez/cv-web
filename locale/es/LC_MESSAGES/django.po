@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 15:39+0100\n"
+"POT-Creation-Date: 2026-12-10 15:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,13 +47,45 @@ msgstr "perfil"
 msgid "profiles"
 msgstr "perfiles"
 
-#: cv/models/project.py:17
+#: cv/models/profile.py:38
+msgid "social link"
+msgstr "red social"
+
+#: cv/models/profile.py:39
+msgid "social links"
+msgstr "redes sociales"
+
+#: cv/models/project.py:18
 msgid "project"
 msgstr "proyecto"
 
-#: cv/models/project.py:18
+#: cv/models/project.py:19
 msgid "projects"
 msgstr "proyectos"
+
+#: cv/models/project.py:36
+msgid "Image"
+msgstr "Imagen"
+
+#: cv/models/project.py:37
+msgid "Video"
+msgstr "Vídeo"
+
+#: cv/models/project.py:38 templates/cv/sections/projects.html:75
+msgid "Document"
+msgstr "Documento"
+
+#: cv/models/project.py:56
+msgid "media item"
+msgstr "item multimedia"
+
+#: cv/models/project.py:57
+msgid "media"
+msgstr "multimedia"
+
+#: cv/models/project.py:61
+msgid "Upload a file or provide a URL."
+msgstr "Sube un archivo o indica una URL"
 
 #: cv/models/skill.py:11
 msgid "skill category"
@@ -63,11 +95,11 @@ msgstr "categoría de habilidad"
 msgid "skill categories"
 msgstr "categorías de habilidad"
 
-#: cv/models/skill.py:30
+#: cv/models/skill.py:34
 msgid "skill"
 msgstr "habilidad"
 
-#: cv/models/skill.py:31
+#: cv/models/skill.py:35
 msgid "skills"
 msgstr "habilidades"
 
@@ -83,7 +115,7 @@ msgstr "Educación"
 msgid "Skills"
 msgstr "Habilidades"
 
-#: templates/base.html:38
+#: templates/base.html:38 templates/cv/sections/projects.html:7
 msgid "Projects"
 msgstr "Proyectos"
 
@@ -95,10 +127,30 @@ msgstr "Web de la institución"
 msgid "Company website"
 msgstr "Web de la empresa"
 
-#: templates/cv/sections/profile.html:60
+#: templates/cv/sections/profile.html:59
 msgid "About me"
 msgstr "Sobre mí"
 
-#: templates/cv/sections/skills.html:19
+#: templates/cv/sections/projects.html:33
+msgid "Previous"
+msgstr "Anterior"
+
+#: templates/cv/sections/projects.html:43
+msgid "Slide"
+msgstr "Desliza"
+
+#: templates/cv/sections/projects.html:49
+msgid "Next"
+msgstr "Siguiente"
+
+#: templates/cv/sections/projects.html:95
+msgid "View project"
+msgstr "Ver proyecto"
+
+#: templates/cv/sections/projects.html:101
+msgid "Source code"
+msgstr "Código fuente"
+
+#: templates/cv/sections/skills.html:20
 msgid "Languages"
 msgstr "Idiomas"

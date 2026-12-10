@@ -11890,4 +11890,8 @@ html {
   mask: var(--icon) center/contain no-repeat;
 }
 
+.project-indicators [data-bs-target] {
+  background-color: var(--bs-primary);
+}
+
 /*# sourceMappingURL=main.css.map */

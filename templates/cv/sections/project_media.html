@@ -1,0 +1,11 @@
+{% if media.kind == "image" %}
+    <img src="{{ media.source }}" loading="lazy"
+         alt="{{ media.title|default:project.title }}"
+         class="object-fit-cover">
+{% elif media.file %}
+    <video src="{{ media.source }}" controls preload="metadata"></video>
+{% else %}
+    <iframe src="{{ media.url }}" loading="lazy" allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="{{ media.title|default:project.title }}"></iframe>
+{% endif %}

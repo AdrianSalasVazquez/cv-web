@@ -3,7 +3,7 @@ from .education import Education
 from .experience import Experience, ExperiencePoint
 from .language import Language
 from .profile import Profile, SocialLink
-from .project import Project
+from .project import Project, ProjectMedia
 from .skill import Skill, SkillCategory
 
 __all__ = [
@@ -15,6 +15,7 @@ __all__ = [
     "Profile",
     "SocialLink",
     "Project",
+    "ProjectMedia",
     "Skill",
     "SkillCategory",
 ]

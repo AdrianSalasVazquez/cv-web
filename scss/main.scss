@@ -21,3 +21,9 @@ html {
   -webkit-mask: var(--icon) center / contain no-repeat;
   mask: var(--icon) center / contain no-repeat;
 }
+
+.project-indicators {
+  [data-bs-target] {
+    background-color: var(--bs-primary);
+  }
+}

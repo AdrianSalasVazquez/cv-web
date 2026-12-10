@@ -1,5 +1,5 @@
 from modeltranslation.translator import register, TranslationOptions
-from .models import Education, Experience, ExperiencePoint, Language, Profile, Project, SkillCategory
+from .models import Education, Experience, ExperiencePoint, Language, Profile, Project, ProjectMedia, SkillCategory
 
 @register(Education)
 class EducationTranslationOptions(TranslationOptions):
@@ -24,6 +24,10 @@ class ProfileTranslationOptions(TranslationOptions):
 @register(Project)
 class ProjectTranslationOptions(TranslationOptions):
     fields = ("description",)
+
+@register(ProjectMedia)
+class ProjectMediaTranslationOptions(TranslationOptions):
+    fields = ("title",)
 
 @register(SkillCategory)
 class SkillCategoryTranslationOptions(TranslationOptions):

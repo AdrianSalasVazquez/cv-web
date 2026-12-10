@@ -3,14 +3,17 @@
     <div class="container">
         <div class="rounded-4 overflow-hidden shadow-sm bg-white">
 
+            {# Cabecera #}
             <header class="text-bg-primary text-center p-3">
                 <h2 class="h3 fw-bold mb-0">{% trans "Experience" %}</h2>
             </header>
 
+            {# Accordion por cada experiencia #}
             <div class="accordion accordion-flush" id="accordionExperience">
 
                 {% for experience in experiences %}
                     <div class="accordion-item">
+                        {# Cabecera del elemto del accordion #}
                         <h3 class="accordion-header">
                             <button
                                 class="accordion-button {% if not forloop.first %}collapsed{% endif %}"
@@ -36,6 +39,7 @@
                             </button>
                         </h3>
 
+                        {# Cuerpo del elemento accordion #}
                         <div
                             id="experience-{{ experience.pk }}"
                             class="accordion-collapse collapse {% if forloop.first %}show{% endif %}"

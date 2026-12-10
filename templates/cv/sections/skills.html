@@ -3,14 +3,18 @@
     <div class="container">
         <div class="rounded-4 overflow-hidden shadow-sm bg-white">
 
+            {# Cabecera #}
             <header class="text-bg-primary text-center p-3">
                 <h2 class="h3 fw-bold mb-0">{% trans "Skills" %}</h2>
             </header>
 
+            {# Accordion de todas las categorias #}
             <div class="accordion accordion-flush" id="accordionSkills">
 
+                {# El primer elemento del accordion siempre van a estar los idiomas #}
                 <div class="accordion-item">
 
+                    {# Cabecera del grupo de idiomas #}
                     <h3 class="accordion-header">
                         <button class="accordion-button fw-semibold" type="button"
                                 data-bs-toggle="collapse"
@@ -21,10 +25,12 @@
                         </button>
                     </h3>
 
+                    {# Grupo de idiomas #}
                     <div id="skills-languages" class="accordion-collapse collapse show">
                         <div class="accordion-body">
                             <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
 
+                                {# Por cada idioma genera una card con el nombre del idioma y el nivel #}
                                 {% for language in languages %}
                                     <div class="col">
                                         <div class="card h-100 bg-body">
@@ -42,8 +48,11 @@
 
                 </div>
 
+                {# Ahora por cada categoria de habilidades genea un elemto de accodion #}
                 {% for category in skill_categories %}
                     <div class="accordion-item">
+
+                        {# Cabecera para cada categoría de habilidades #}
                         <h3 class="accordion-header">
                             <button class="accordion-button fw-semibold" type="button"
                                     data-bs-toggle="collapse"
@@ -54,9 +63,12 @@
                             </button>
                         </h3>
 
+                        {# Cuerpo para la categoría #}
                         <div id="skills-{{ category.pk }}" class="accordion-collapse collapse show">
                             <div class="accordion-body">
                                 <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+
+                                    {# Por cada habilidad en la categoría genera su card con su nombre, icono y nivel #}
                                     {% for skill in category.skills.all %}
                                         <div class="col">
                                             <div class="card h-100 bg-body">

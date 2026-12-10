@@ -3,19 +3,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
+    {# Importación para los iconos de bootstrap #}
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    {# Aqui se importa el bootstrap5 modificado con SASS #}
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
     <title>
         {% block title %}
             CV - Adrián Salas
         {% endblock %}
     </title>
-    <link rel="stylesheet" href="{% static 'css/main.css' %}">
 </head>
 
 <body>
 
+    {# Barra superior de navegación #}
     <nav class="navbar navbar-expand-lg bg-primary sticky-top border-bottom border-white" data-bs-theme="dark">
         <div class="container">
             <a class="navbar-brand lh-sm" href="#profile">
@@ -41,11 +43,15 @@
         </div>
     </nav>
 
+    {# Contenedor de contenido #}
     <div class="container mt-4">
         {% block content %}
         {% endblock %}
     </div>
 
+    {# Footer #}
+
+    {# Aqui se importa el JS que necesita bootstrap5 #}
     <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
 </body>
 

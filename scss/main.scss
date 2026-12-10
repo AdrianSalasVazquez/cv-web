@@ -12,6 +12,7 @@ html {
   scroll-padding-top: $nav-offset;
 }
 
+// Realiza una máscara por encima de los SVG para poder tintarlos segun las necesidades de la interfaz
 .svg-icon {
   display: inline-block;
   flex-shrink: 0;
@@ -22,6 +23,7 @@ html {
   mask: var(--icon) center / contain no-repeat;
 }
 
+// Colorea los indicadores del carousel
 .project-indicators {
   [data-bs-target] {
     background-color: var(--bs-primary);

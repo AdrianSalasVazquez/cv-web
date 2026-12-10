@@ -3,20 +3,25 @@
     <div class="container">
         <div class="rounded-4 overflow-hidden shadow-sm bg-white">
 
+            {# Cabecera #}
             <header class="text-bg-primary text-center p-3">
                 <h2 class="h3 fw-bold mb-0">{% trans "Education" %}</h2>
             </header>
 
+            {# Lista de estudios #}
             <ul class="list-group list-group-flush">
                 {% for study in education %}
                     <li class="list-group-item px-4 py-3">
                         <div class="d-flex align-items-start gap-3">
 
+                            {# Logo de la institución #}
                             {% if study.logo %}
                                 <img src="{{ study.logo.url }}" alt="" width="40" height="40" class="rounded flex-shrink-0">
                             {% endif %}
 
                             <div class="flex-grow-1">
+
+                                {# Cabecera del estudio con el título, la organización y el periodo #}
                                 <div class="d-flex flex-column flex-md-row justify-content-md-between">
                                     <div>
                                         <span class="d-block fw-semibold">{{ study.title }}</span>
@@ -25,12 +30,14 @@
                                     <span class="small text-body-secondary mt-1 mt-md-0">{{ study.period }}</span>
                                 </div>
 
+                                {# El enlace de la organización si tiene #}
                                 {% if study.organization_url %}
                                     <a class="icon-link small" href="{{ study.organization_url }}" target="_blank" rel="noopener">
                                         <i class="bi bi-box-arrow-up-right"></i>{% trans "Institution website" %}
                                     </a>
                                 {% endif %}
 
+                                {# La descripción del estudio #}
                                 {% if study.description %}
                                     <p class="mt-2 mb-0">{{ study.description }}</p>
                                 {% endif %}
